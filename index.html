@@ -218,6 +218,7 @@
 
         /* ── GLOVO SECTION ───────────────────────────────── */
         .glovo-section { background:var(--surface); padding:64px 64px; position:relative; }
+        .sep-banda { height:64px; background:var(--bg); }
         .glovo-section::before { content:''; position:absolute; inset:0; background:url('assets/fondo glovo.webp') center/cover no-repeat; opacity:.45; pointer-events:none; }
         .glovo-inner { max-width:1200px; margin:0 auto; display:grid; grid-template-columns:1fr auto; gap:60px; align-items:center; position:relative; z-index:1; }
         .glovo-badge { display:inline-flex; align-items:center; gap:10px; background:rgba(255,194,68,.1); border:1px solid rgba(255,194,68,.25); padding:8px 18px; margin-bottom:20px; font-size:10px; letter-spacing:.4em; text-transform:uppercase; color:var(--glovo); }
@@ -378,6 +379,8 @@
             .contact-map-col { min-height:320px; }
             .map-frame { min-height:320px; }
             .glovo-section { padding:72px 24px; }
+            .sep-banda { height:40px; }
+            #contacto { padding-top:72px; padding-bottom:72px; }
             .glovo-inner { grid-template-columns:1fr; gap:32px; }
             .glovo-cta-wrap { justify-content:center; }
             .btn-glovo-big { max-width:280px; }
@@ -430,6 +433,8 @@
             .map-frame { min-height:240px; }
             .contact-map-col { min-height:240px; }
             .glovo-section { padding:56px 16px; }
+            .sep-banda { height:28px; }
+            #contacto { padding-top:56px; padding-bottom:56px; }
             .btn-glovo-big { padding:22px 28px; width:100%; max-width:none; }
             .reviews-strip { padding:36px 16px; }
             .reviews-strip-grid { grid-template-columns:1fr; }
@@ -929,7 +934,7 @@
     </div>
 </div>
 
-<div style="height:64px;background:var(--bg);"></div>
+<div class="sep-banda" aria-hidden="true"></div>
 
 <!-- ══ CONTACTO ══════════════════════════════════════════════ -->
 <section class="sec" id="contacto">
